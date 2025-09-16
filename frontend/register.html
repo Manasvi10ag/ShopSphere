@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Register</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1><a href="/">ShopSphere</a></h1>
+    <nav>
+      <a href="/cart.html">Cart</a>
+      <a href="/login.html" id="authLink">Login</a>
+    </nav>
+  </header>
+  <main class="auth-page">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <label>Username <input type="text" name="username" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Password <input type="password" name="password" required></label>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have account? <a href="/login.html">Login</a></p>
+  </main>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

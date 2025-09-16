@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Cart</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1><a href="/">ShopSphere</a></h1>
+    <nav>
+      <a href="/login.html" id="authLink">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Total: <strong id="total">₹ 0</strong></p>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </main>
+
+  <script src="/js/cart.js"></script>
+  <script>
+    const token = localStorage.getItem('token');
+    const authLink = document.getElementById('authLink');
+    if (token) authLink.textContent = 'Logout';
+    authLink.addEventListener('click', (e) => {
+      if (token) { e.preventDefault(); localStorage.removeItem('token'); localStorage.removeItem('user'); location.reload(); }
+    });
+  </script>
+</body>
+</html>
